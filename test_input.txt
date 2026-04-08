@@ -1,0 +1,24 @@
+1
+Alice
+20
+S001
+3.8
+2
+Dr.Smith
+45
+T001
+Physics
+75000
+3
+Introduction to Physics
+PHYS101
+5
+T001
+PHYS101
+4
+S001
+PHYS101
+6
+7
+8
+0
